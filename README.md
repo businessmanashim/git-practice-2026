@@ -6,3 +6,5 @@ Learning network automation with Git.
 Learning automation after lunch
 Its one thirty
 
+Learn Python after 2
+
